@@ -49,16 +49,6 @@
     "category_slug": "pilka-nozna",
     "image": "https://cdn.przegladsportowy.onet.pl/1/2Pmk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy80ZWVhMmM1ZWVhMGNjMTE4OWQzZGIxZDNmM2VhZDg0Yi5qcGeSlQPNAftOzQerzQRQkwXNCWDNBkDeAAKhMAehMQQ"
   },
-  "752d9dfa-96e9-4e46-8294-f5a05629105e": {
-    "title": "Fatalne losowanie. Trener reprezentacji Polski ostrzega nie tylko przed Anglią",
-    "link": "https://przegladsportowy.onet.pl/zuzel/reprezentacja-polski/fatalne-losowanie-trener-reprezentacji-polski-ostrzega-nie-tylko-przed-anglia/163rsgh",
-    "published": "2026-12-19T05:00:00+00:00",
-    "summary": "Już wiadomo, w którym półfinale Speedway of Nations 2027, a więc mistrzostw świata w formie par, wystartuje w lipcu reprezentacja Polski. Będzie to strasznie niewygodny teren, jakim jest brytyjskie Glasgow. Właśnie tego chciał uniknąć nasz trener Stanisław Chomski, ale podkreślał też: \"Jeżeli myślimy o tym, aby pierwszy raz w historii w końcu wygrać SoN, to nie możemy bać się żadnego obiektu\"",
-    "id": "752d9dfa-96e9-4e46-8294-f5a05629105e",
-    "category": "Żużel",
-    "category_slug": "zuzel",
-    "image": "https://cdn.przegladsportowy.onet.pl/1/bJdk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy85NGY5OGYwYTcwY2NjYjc4MjFlY2U1MGY5YWQxZmMxOS5qcGeSlQMAb80N180HyJMFzQlgzQZA3gACoTAHoTEE"
-  },
   "93419a2d-4182-4fd2-8484-87d40c3d98f4": {
     "title": "Dom Piotra Żyły robi wrażenie. \"Pokoi mam dosyć sporo\"",
     "link": "https://przegladsportowy.onet.pl/ofsajd/dom-piotra-zyly-robi-wrazenie-ale-luksusy/9vc9j93",
@@ -5478,5 +5468,25 @@
     "category": "Piłka ręczna",
     "category_slug": "pilka-reczna",
     "image": "https://cdn.przegladsportowy.onet.pl/1/lHqk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9mZjdlZTRjZDNjMTEzZTg5NzYxNDQ5MmVmYjQxN2FlZC5wbmeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE"
+  },
+  "d963a541-8067-4899-b7c3-9ccfae5df750": {
+    "title": "Jelena Rybakina - Aryna Sabalenka [RELACJA NA ŻYWO]",
+    "link": "https://przegladsportowy.onet.pl/tenis/jelena-rybakina-aryna-sabalenka-relacja-na-zywo-hit-w-the-six-live/xwyzn31",
+    "published": "2026-12-26T05:00:00+00:00",
+    "summary": "To jest absolutny hit turnieju The Six! W starciu o finał mierzą się była i obecna liderka światowego rankingu.",
+    "id": "d963a541-8067-4899-b7c3-9ccfae5df750",
+    "category": "Tenis",
+    "category_slug": "tenis",
+    "image": "https://cdn.przegladsportowy.onet.pl/1/Gilk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9hMzcwMjZhZWU5MjlhYzk3OTIzNGE5YjgyOTdhODdiYS5qcGeSlQMAzKXNElzNClOTBc0JYM0GQN4AAqEwB6ExBA"
+  },
+  "1c3f898a-b59d-4f8f-a073-1963e1790142": {
+    "title": "Hampel wspomina Drużynowy Puchar Świata. \"To była niepowtarzalna atmosfera\"",
+    "link": "https://przegladsportowy.onet.pl/zuzel/druzynowy-puchar-swiata/druzynowy-puchar-swiata-oczami-jaroslawa-hampela-wyjatkowe-wspomnienia/jm0t71k",
+    "published": "2026-12-26T05:00:00+00:00",
+    "summary": "Lata 2005–2014 w światowym żużlu to czas absolutnej dominacji dwóch reprezentacji — Polski oraz Danii. Oba kraje podzieliły między sobą dziesięć kolejnych tytułów drużynowych mistrzów świata, a nieznacznie lepsi okazali się biało-czerwoni, którzy wygrali sześć edycji, przy czterech triumfach Duńczyków. W każdym ze zwycięstw Polaków swój udział miał Jarosław Hampel, który jest jedynym zawodnikiem w historii DPŚ z sześcioma krążkami z najcenniejszego kruszcu. — Te zawody to było wydarzenie całego sezonu — wspomina w rozmowie z Przeglądem Sportowym Onet.",
+    "id": "1c3f898a-b59d-4f8f-a073-1963e1790142",
+    "category": "Żużel",
+    "category_slug": "zuzel",
+    "image": "https://cdn.przegladsportowy.onet.pl/1/OJ4k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iMjY4NDQ5ZjhmODMzZmJhMDM2MGFiZWY5MWFiZGI1Yy5wbmeTlQMAc80GAM0DYJMFzQlgzQZAlQfZkWh0dHBzOi8vY2RuLnByemVnbGFkc3BvcnRvd3kub25ldC5wbC8xL1NtWGs5azZhSFIwY0hNNkx5OWpaRzR1Y0hKNlpXZHNZV1J6Y0c5eWRHOTNlUzV2Ym1WMExuQnNMMmx0Wnk5bmNtRm1hV3RoTFdGcExYWXhMbkJ1WjVHVkFnQXV3OFBlQUFLaE1BZWhNUVEGwgDeAAKhMAehMQQ"
   }
 }
